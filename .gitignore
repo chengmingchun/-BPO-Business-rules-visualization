@@ -1,0 +1,15 @@
+.idea/
+.vscode/
+*.iml
+
+target/
+build/
+dist/
+node_modules/
+
+*.log
+.DS_Store
+Thumbs.db
+
+backend/.mvn/
+frontend/.env.local
